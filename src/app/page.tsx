@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import birthdayData from "@/data/birthdays.json";
+import VisitCounter from "@/components/VisitCounter";
 import {
   stableIndex,
   MAGICAL_ADS,
@@ -463,6 +464,7 @@ export default function Home() {
                   <span>·</span>
                   <a href="https://apoorvdarshan.com" target="_blank" rel="noopener noreferrer">Blog</a>
                 </div>
+                <VisitCounter />
               </div>
             </div>
           </motion.div>
@@ -668,6 +670,7 @@ export default function Home() {
                 <div className="footer-credit">
                   Made by <a href="https://apoorvdarshan.com" target="_blank" rel="noopener noreferrer">Apoorv Darshan</a>
                 </div>
+                <VisitCounter />
               </div>
             </div>
           </motion.div>

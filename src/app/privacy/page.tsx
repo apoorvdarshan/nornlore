@@ -16,10 +16,11 @@ export default function Privacy() {
       <div className="legal-body">
         <h1 className="legal-title">Privacy Policy</h1>
 
-        <p className="legal-date">Last updated: March 2026</p>
+        <p className="legal-date">Last updated: December 2026</p>
 
         <h2 className="legal-heading">I. What We Collect</h2>
         <p>Nornlore does not collect, store, or transmit any personal data. We do not use cookies, analytics, tracking pixels, or any form of user identification. The date you enter stays in your browser and is never sent to any server.</p>
+        <p>The visitor count in the footer counts visits anonymously: your IP address and browser type are used only as a salted hash, kept for six hours, to avoid counting the same visit twice; it uses no cookies, and your browser stores just the date it was last counted.</p>
 
         <h2 className="legal-heading">II. Third-Party Services</h2>
         <p>Nornlore fetches data from the following third-party services at runtime:</p>
@@ -30,7 +31,7 @@ export default function Privacy() {
         <p>These services may log your IP address according to their own policies. We have no control over this.</p>
 
         <h2 className="legal-heading">III. Local Storage</h2>
-        <p>Nornlore does not use localStorage, sessionStorage, or IndexedDB. No data persists on your device between sessions.</p>
+        <p>Apart from the date the visitor count last counted your browser, Nornlore does not use localStorage, sessionStorage, or IndexedDB, and nothing else persists on your device between sessions.</p>
 
         <h2 className="legal-heading">IV. Children</h2>
         <p>Nornlore is suitable for all ages. Since we collect no data, there are no special provisions needed for children under 13.</p>

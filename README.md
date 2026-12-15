@@ -21,6 +21,7 @@
 - SEO optimized with Open Graph, Twitter Cards, JSON-LD structured data, sitemap
 - Vercel Analytics integration
 - Terms of Use and Privacy Policy pages
+- Public visitor count in the footer (anonymous, no cookies)
 
 ## Run Locally
 
@@ -90,6 +91,10 @@ src/
     privacy/page.tsx  — Privacy Policy
     robots.ts         — Search engine crawl rules
     sitemap.ts        — XML sitemap
+  components/
+    VisitCounter.tsx  — Footer visitor count
+  lib/
+    visits.ts         — Visitor count request and formatting
   data/
     birthdays.json    — All historical facts (keyed by MM-DD)
     fillerContent.ts  — Magical ads, notices, weather, headlines

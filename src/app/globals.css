@@ -739,6 +739,38 @@ body {
   text-decoration: underline;
 }
 
+/* Visitor count: the line keeps its height while empty, so the count fades in without moving anything. */
+.footer-visits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 1.6em;
+  margin-top: 4px;
+  font-family: 'IM Fell English', serif;
+  font-size: 0.62rem;
+  letter-spacing: 2px;
+  color: var(--faded);
+}
+
+.footer-visits-count {
+  animation: visits-in 0.6s ease-out both;
+}
+
+.footer-visits-mark {
+  margin: 0 8px;
+  font-size: 0.85em;
+  opacity: 0.6;
+}
+
+@keyframes visits-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-visits-count { animation: none; }
+}
+
 /* ═══════════════ LANDING PAGE ═══════════════ */
 .landing-cta {
   padding: 30px 20px;
@@ -979,6 +1011,7 @@ body {
   .footer-disclaimer { font-size: 0.55rem; }
   .footer-links { font-size: 0.55rem; flex-wrap: wrap; }
   .footer-socials { font-size: 0.55rem; flex-wrap: wrap; }
+  .footer-visits { font-size: 0.55rem; letter-spacing: 1px; }
   .paper-footer { padding: 10px 12px 8px; }
 }
 
