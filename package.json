@@ -18,7 +18,7 @@
     "@types/node": "^22.15.0",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "typescript": "^5.8.0",
+    "typescript": "^7.0.2",
     "wrangler": "^4.110.0"
   }
 }
