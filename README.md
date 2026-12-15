@@ -74,7 +74,7 @@ All birthday data lives in `src/data/birthdays.json`. The file is keyed by `MM-D
 
 ## Tech Stack
 
-- [Next.js](https://nextjs.org) 15 (App Router)
+- [Next.js](https://nextjs.org) 16 (App Router)
 - [Motion](https://motion.dev) (animations)
 - [Vercel Analytics](https://vercel.com/analytics)
 - Google Fonts: UnifrakturMaguntia, IM Fell English, IM Fell DW Pica, Playfair Display, Cinzel Decorative
