@@ -16,10 +16,11 @@ export default function Privacy() {
       <div className="legal-body">
         <h1 className="legal-title">Privacy Policy</h1>
 
-        <p className="legal-date">Last updated: December 2026</p>
+        <p className="legal-date">Last updated: December 15, 2026</p>
 
         <h2 className="legal-heading">I. What We Collect</h2>
-        <p>Nornlore does not collect, store, or transmit any personal data. We do not use cookies, analytics, tracking pixels, or any form of user identification. The date you enter stays in your browser and is never sent to any server.</p>
+        <p>Nornlore does not collect, store, or transmit any personal data. We do not use cookies, tracking pixels, or any form of user identification. The date you enter stays in your browser and is never sent to any server.</p>
+        <p>Nornlore uses Cloudflare Web Analytics to see how many people visit and which pages they view. It sets no cookies, stores nothing on your device and doesn&apos;t follow you to other sites. We only see totals, such as page views, referring sites, countries, browser and device types, and page load times.</p>
         <p>The visitor count in the footer counts visits anonymously: your IP address and browser type are used only as a salted hash, kept for six hours, to avoid counting the same visit twice; it uses no cookies, and your browser stores just the date it was last counted.</p>
 
         <h2 className="legal-heading">II. Third-Party Services</h2>
@@ -34,7 +35,7 @@ export default function Privacy() {
         <p>Apart from the date the visitor count last counted your browser, Nornlore does not use localStorage, sessionStorage, or IndexedDB, and nothing else persists on your device between sessions.</p>
 
         <h2 className="legal-heading">IV. Children</h2>
-        <p>Nornlore is suitable for all ages. Since we collect no data, there are no special provisions needed for children under 13.</p>
+        <p>Nornlore is suitable for all ages. Since we collect no personal data, there are no special provisions needed for children under 13.</p>
 
         <h2 className="legal-heading">V. Changes</h2>
         <p>We may update this policy if the site&apos;s functionality changes. Any updates will be reflected on this page.</p>

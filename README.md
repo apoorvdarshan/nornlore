@@ -19,7 +19,7 @@
 - Mobile responsive with horizontal-scroll photo strips
 - Shareable date links (`?date=MM-DD`)
 - SEO optimized with Open Graph, Twitter Cards, JSON-LD structured data, sitemap
-- Vercel Analytics integration
+- Cloudflare Web Analytics (cookieless page-view totals, added by Cloudflare at the edge)
 - Terms of Use and Privacy Policy pages
 - Public visitor count in the footer (anonymous, no cookies)
 
@@ -76,7 +76,7 @@ All birthday data lives in `src/data/birthdays.json`. The file is keyed by `MM-D
 
 - [Next.js](https://nextjs.org) 16 (App Router)
 - [Motion](https://motion.dev) (animations)
-- [Vercel Analytics](https://vercel.com/analytics)
+- [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/)
 - Google Fonts: UnifrakturMaguntia, IM Fell English, IM Fell DW Pica, Playfair Display, Cinzel Decorative
 
 ## Project Structure
@@ -85,7 +85,7 @@ All birthday data lives in `src/data/birthdays.json`. The file is keyed by `MM-D
 src/
   app/
     page.tsx          — Landing page + newspaper view
-    layout.tsx        — Root layout, SEO meta, analytics
+    layout.tsx        — Root layout, SEO meta
     globals.css       — All styles (newspaper theme)
     terms/page.tsx    — Terms of Use
     privacy/page.tsx  — Privacy Policy
