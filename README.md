@@ -4,82 +4,75 @@
 
 # Nornlore
 
-**What history shares your birthday?** Enter your birth date and discover the famous people, world events, music releases, and movies tied to your exact day in history — presented as a magical Daily Prophet-style newspaper.
+**What made headlines on your birthday?** Nornlore turns a month and day into a Daily Prophet-style newspaper. Read about famous births, world events, music releases and film premieres from different years on a single front page.
 
-**Live:** [nornlore.apoorvdarshan.com](https://nornlore.apoorvdarshan.com)
+[Choose your birthday](https://nornlore.apoorvdarshan.com) and select **Read the Chronicle**, or open an edition below.
 
-## Features
+| August 15 · Woodstock begins | November 9 · The Berlin Wall falls |
+| :---: | :---: |
+| [![Woodstock music festival](public/showcase/Woodstock.gif)](https://nornlore.apoorvdarshan.com/?date=08-15) | [![Fall of the Berlin Wall](public/showcase/Fall_of_the_Berlin_Wall.gif)](https://nornlore.apoorvdarshan.com/?date=11-09) |
 
-- All events for a date on one dense Daily Prophet-style newspaper page
-- Giant headlines, drop caps, halftone photos, filler headlines, magical ads, weather, classifieds
-- 1,747 animated GIFs — "moving photographs" for historical events and famous people
-- Wikipedia extracts fetched at runtime for rich article content
-- Themed loading screen with printing press animation
-- Iconic GIFs scattered on landing page (Apollo 11, Marilyn Monroe, Elvis, etc.)
-- Mobile responsive with horizontal-scroll photo strips
-- Shareable date links (`?date=MM-DD`)
-- SEO optimized with Open Graph, Twitter Cards, JSON-LD structured data, sitemap
-- Cloudflare Web Analytics (cookieless page-view totals, added by Cloudflare at the edge)
-- Terms of Use and Privacy Policy pages
-- Public visitor count in the footer (anonymous, no cookies)
+**Share This Edition** copies a link like `?date=08-15`. Everyone gets the same stories for that date, but the paper shuffles them each time it opens. A different story may take the lead.
 
-## Run Locally
+## Inside the paper
+
+- **366 dates, 2,594 stories.** The archive includes February 29. You never need to enter a birth year.
+- **Moving photographs.** Eight pictures on the landing page open their own editions. Inside, the paper draws from 1,747 animated GIFs, with horizontal photo strips on mobile.
+- **From the printing press.** A press animation introduces pages of halftone photos, drop caps and oversized headlines. Fictional ads, weather reports and classifieds fill the gaps between stories.
+
+## Run locally
+
+With Node.js and npm installed:
 
 ```bash
-npm install
+git clone https://github.com/apoorvdarshan/nornlore.git
+cd nornlore
+npm ci
 npm run dev
 ```
 
-Build for production:
+Open [the November 9 edition](http://localhost:3000/?date=11-09) to see the paper directly.
 
-```bash
-npm run build
-npm start
-```
+For production, `npm run build` exports the static site to `out/`. Serve that directory with a static web server. The project's [Next.js configuration](next.config.mjs) uses `output: "export"`, so `next start` cannot serve this build.
 
-## Contributing Data
+## Add a story
 
-All birthday data lives in `src/data/birthdays.json`. The file is keyed by `MM-DD` date strings. Each key maps to an array of fact objects.
-
-### Fact Object Schema
+Find the zero-padded `MM-DD` key in [the birthday archive](src/data/birthdays.json) and append a fact to its array. Here's an existing entry under `11-09`:
 
 ```json
 {
-  "type": "person | event | music | movie",
-  "title": "Name or title of the fact",
-  "year": 1969,
-  "description": "A short, compelling description",
-  "wikipediaSlug": "Wikipedia_Article_Title",
-  "spotifyTrackId": "spotify track ID or null",
-  "youtubeId": "YouTube video ID or null"
+  "type": "event",
+  "title": "Berlin Wall Falls",
+  "year": 1989,
+  "description": "East Germany opened its borders and jubilant crowds began tearing down the Berlin Wall, the most iconic moment of the Cold War's end and German reunification.",
+  "wikipediaSlug": "Fall_of_the_Berlin_Wall",
+  "spotifyTrackId": null,
+  "youtubeId": null
 }
 ```
 
-### Field Details
+- Use `person`, `event`, `music` or `movie` for `type`. Include a display title, the year of birth or event, and a one- or two-sentence description.
+- Use the English Wikipedia article slug for `wikipediaSlug`. To supply a moving photograph, add a matching GIF such as `public/gifs/Fall_of_the_Berlin_Wall.gif`.
+- Use `null` for missing slugs and media IDs. The data model includes Spotify and YouTube IDs, but the paper doesn't embed players.
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| `type` | Yes | One of: `person`, `event`, `music`, `movie` |
-| `title` | Yes | Display name |
-| `year` | Yes | The year of the event/birth/release |
-| `description` | Yes | 1-2 sentence description |
-| `wikipediaSlug` | No | Wikipedia article slug for fetching thumbnails and extracts |
-| `spotifyTrackId` | No | Spotify track ID for embedded player (music type) |
-| `youtubeId` | No | YouTube video ID for embedded trailer (movie/event types) |
+Open the corresponding date locally and look for the title anywhere on the page.
 
-## Data Sources
+## Sources and site details
 
-- **Wikipedia** — Thumbnails and extracts fetched at runtime via the [REST API](https://en.wikipedia.org/api/rest_v1/)
-- **Historical facts** — Manually curated and verified
+The historical entries are manually curated. The browser requests additional text from Wikipedia's [Action API](https://en.wikipedia.org/w/api.php). If a local GIF is missing, it looks for a thumbnail through the [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/).
 
-## Tech Stack
+The site includes [Terms of Use](src/app/terms/page.tsx), a [Privacy Policy](src/app/privacy/page.tsx) and an anonymous, cookieless visitor count in the footer. Cloudflare adds cookieless page-view analytics at the edge.
+
+<details>
+<summary>Tech stack and project structure</summary>
 
 - [Next.js](https://nextjs.org) 16 (App Router)
 - [Motion](https://motion.dev) (animations)
 - [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/)
 - Google Fonts: UnifrakturMaguntia, IM Fell English, IM Fell DW Pica, Playfair Display, Cinzel Decorative
+- Open Graph, Twitter Cards, JSON-LD structured data and an XML sitemap
 
-## Project Structure
+### Project structure
 
 ```
 src/
@@ -105,6 +98,8 @@ public/
   og-image.png        — Open Graph social preview image
 ```
 
+</details>
+
 ## Disclaimer
 
 Historical facts presented are real and sourced from publicly available data. All magical theming, wizarding references, fictional advertisements, and newspaper styling are satirical and for entertainment purposes only.
@@ -120,4 +115,4 @@ Made by [Apoorv Darshan](https://apoorvdarshan.com)
 
 ## License
 
-See [LICENSE](LICENSE).
+[MIT License](LICENSE) © 2026 Apoorv Darshan.
