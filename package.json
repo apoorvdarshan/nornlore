@@ -6,7 +6,7 @@
     "dev": "next dev --port 3000",
     "build": "next build",
     "start": "next start",
-    "deploy": "npx wrangler deploy"
+    "deploy": "npm run build && npx --yes gh-pages@6.3.0 -d out --nojekyll"
   },
   "dependencies": {
     "motion": "^15.0.2",

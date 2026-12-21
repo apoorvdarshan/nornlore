@@ -6,7 +6,7 @@
 
 **What history shares your birthday?** Enter your birth date and discover the famous people, world events, music releases, and movies tied to your exact day in history — presented as a magical Daily Prophet-style newspaper.
 
-**Live:** [nornlore.apoorvdarshan.com](https://nornlore.apoorvdarshan.com)
+**Live:** [apoorvdarshan.github.io/nornlore/](https://apoorvdarshan.github.io/nornlore/)
 
 ## Features
 
@@ -19,7 +19,7 @@
 - Mobile responsive with horizontal-scroll photo strips
 - Shareable date links (`?date=MM-DD`)
 - SEO optimized with Open Graph, Twitter Cards, JSON-LD structured data, sitemap
-- Cloudflare Web Analytics (cookieless page-view totals, added by Cloudflare at the edge)
+- Static export hosted on GitHub Pages
 - Terms of Use and Privacy Policy pages
 - Public visitor count in the footer (anonymous, no cookies)
 
@@ -34,6 +34,8 @@ Build for production:
 
 ```bash
 npm run build
+# Publish the export to the gh-pages branch
+npm run deploy
 npm start
 ```
 
@@ -76,7 +78,7 @@ All birthday data lives in `src/data/birthdays.json`. The file is keyed by `MM-D
 
 - [Next.js](https://nextjs.org) 16 (App Router)
 - [Motion](https://motion.dev) (animations)
-- [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/)
+- [GitHub Pages](https://pages.github.com/)
 - Google Fonts: UnifrakturMaguntia, IM Fell English, IM Fell DW Pica, Playfair Display, Cinzel Decorative
 
 ## Project Structure

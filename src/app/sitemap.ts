@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://nornlore.apoorvdarshan.com";
+  const base = "https://apoorvdarshan.github.io/nornlore/";
 
   const entries: MetadataRoute.Sitemap = [
     {
@@ -13,13 +13,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${base}/terms`,
+      url: `${base}terms/`,
       lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
-      url: `${base}/privacy`,
+      url: `${base}privacy/`,
       lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.3,
@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const mm = String(m).padStart(2, "0");
       const dd = String(d).padStart(2, "0");
       entries.push({
-        url: `${base}/?date=${mm}-${dd}`,
+        url: `${base}?date=${mm}-${dd}`,
         lastModified: new Date(),
         changeFrequency: "monthly",
         priority: 0.7,

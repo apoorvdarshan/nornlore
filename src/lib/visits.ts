@@ -1,6 +1,6 @@
 /** Public visitor count from visits.apoorvdarshan.com, shown in the page footer. */
 export const VISITS_URL = "https://visits.apoorvdarshan.com/v1/nornlore";
-export const VISIT_DAY_KEY = "visit-day";
+export const VISIT_DAY_KEY = "nornlore:visit-day";
 
 /** Only the deployed site counts: never local dev, plain http or loopback hosts. */
 export function isDeployedSite(loc: { protocol: string; hostname: string }): boolean {

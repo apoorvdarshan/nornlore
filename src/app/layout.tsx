@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const SITE_URL = "https://nornlore.apoorvdarshan.com";
+const SITE_URL = "https://apoorvdarshan.github.io/nornlore/";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
       "Enter your birthday and discover famous events, people, music, and movies that share your date. Daily Prophet style newspaper with 2,594 tales.",
     images: [
       {
-        url: "/og-image.png",
+        url: `${SITE_URL}og-image.png`,
         width: 1200,
         height: 630,
         alt: "Nornlore — What History Shares Your Birthday? Daily Prophet style birthday newspaper",
@@ -87,12 +87,12 @@ export const metadata: Metadata = {
     title: "Nornlore — What History Shares Your Birthday?",
     description:
       "Discover famous events, people, music, and movies that share your birthday. Daily Prophet style newspaper. 366 dates, 2,594 tales.",
-    images: ["/og-image.png"],
+    images: [`${SITE_URL}og-image.png`],
     creator: "@apoorvdarshan",
   },
   icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: `${SITE_URL}favicon.ico`,
+    apple: `${SITE_URL}apple-touch-icon.png`,
   },
   robots: {
     index: true,

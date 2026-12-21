@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://nornlore.apoorvdarshan.com/sitemap.xml",
+    sitemap: "https://apoorvdarshan.github.io/nornlore/sitemap.xml",
   };
 }

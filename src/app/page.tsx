@@ -110,7 +110,7 @@ function WikiPhoto({ slug, title }: { slug: string; title: string }) {
   const [src, setSrc] = useState<string | null>(null);
   const [isGif, setIsGif] = useState(false);
   useEffect(() => {
-    const gifPath = `/gifs/${slug}.gif`;
+    const gifPath = `/nornlore/gifs/${slug}.gif`;
     const img = new Image();
     img.onload = () => { setSrc(gifPath); setIsGif(true); };
     img.onerror = () => {
@@ -240,7 +240,7 @@ export default function Home() {
     if (total === 0) { clearTimeout(timeout); setTimeout(() => setView("prophet"), minDelay); return; }
 
     slugs.forEach((slug) => {
-      const gifPath = `/gifs/${slug}.gif`;
+      const gifPath = `/nornlore/gifs/${slug}.gif`;
       const img = new window.Image();
       img.onload = done;
       img.onerror = done; // count errors as loaded too
@@ -385,7 +385,7 @@ export default function Home() {
                     ].map((item, i) => (
                       <div key={item.gif} className={`scatter-photo scatter-l${i}`} onClick={() => navigateToDate(item.date)} role="button" tabIndex={0}>
                         <div className="photo-box photo-moving">
-                          <img src={`/showcase/${item.gif}`} alt={item.alt || item.caption} loading="lazy" />
+                          <img src={`/nornlore/showcase/${item.gif}`} alt={item.alt || item.caption} loading="lazy" />
                         </div>
                         <div className="scatter-caption">{item.caption}</div>
                       </div>
@@ -421,7 +421,7 @@ export default function Home() {
                     ].map((item, i) => (
                       <div key={item.gif} className={`scatter-photo scatter-r${i}`} onClick={() => navigateToDate(item.date)} role="button" tabIndex={0}>
                         <div className="photo-box photo-moving">
-                          <img src={`/showcase/${item.gif}`} alt={item.alt || item.caption} loading="lazy" />
+                          <img src={`/nornlore/showcase/${item.gif}`} alt={item.alt || item.caption} loading="lazy" />
                         </div>
                         <div className="scatter-caption">{item.caption}</div>
                       </div>
