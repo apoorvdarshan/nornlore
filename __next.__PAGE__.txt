@@ -1,12 +1,12 @@
 1:"$Sreact.fragment"
-3:"/nornlore/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:"/_next/static/chunks/3kd0gwfm-w7nu.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 9:I[47257,["$3"],"ClientPageRoot"]
-a:"/nornlore/_next/static/chunks/366kmelcr_snh.js"
-b:"/nornlore/_next/static/chunks/23lm09urulc18.js"
-c:"/nornlore/_next/static/chunks/3pebbt9h1_gkg.js"
-d:"/nornlore/_next/static/chunks/14848zmo504ns.js"
+a:"/_next/static/chunks/366kmelcr_snh.js"
+b:"/_next/static/chunks/0fhqrfc6l6m2_.js"
+c:"/_next/static/chunks/3pebbt9h1_gkg.js"
+d:"/_next/static/chunks/14848zmo504ns.js"
 e:I[52683,["$3","$a","$b","$c","$d"],"default"]
 11:I[97367,["$3"],"OutletBoundary"]
 12:"$Sreact.suspense"
@@ -14,44 +14,43 @@ e:I[52683,["$3","$a","$b","$c","$d"],"default"]
 16:I[97367,["$3"],"$15"]
 17:"MetadataBoundary"
 18:I[97367,["$3"],"$17"]
-:HL["/nornlore/_next/static/chunks/0x5dtppnf6282.css","style"]
+:HL["/_next/static/chunks/0x5dtppnf6282.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English:ital@0;1&family=IM+Fell+DW+Pica:ital@0;1&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cinzel+Decorative:wght@400;700;900&display=swap","style"]
-2:T49a,{"@context":"https://schema.org","@type":"WebApplication","name":"Nornlore","alternateName":"Nornlore Birthday History","url":"https://apoorvdarshan.github.io/nornlore/","description":"Enter your birthday and discover the famous events, legendary people, music releases, and movies that share your exact date in history. Styled like the Daily Prophet magical newspaper with moving photographs and enchanted chronicles.","applicationCategory":"Entertainment","operatingSystem":"Any","browserRequirements":"Requires JavaScript","keywords":"birthday history, this day in history, famous birthdays, daily prophet, wizarding newspaper, what happened on my birthday, born on this day, celebrity birthdays, birthday newspaper, moving photographs, enchanted chronicles, harry potter newspaper, birthday facts, songs released on my birthday, movies released on my birthday","inLanguage":"en","isAccessibleForFree":true,"author":{"@type":"Person","name":"Apoorv Darshan","url":"https://apoorvdarshan.com","sameAs":["https://github.com/apoorvdarshan","https://www.linkedin.com/in/apoorvdarshan/","https://x.com/apoorvdarshan"]},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}7:X
-8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L9",null,{"Component":"$e","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@f","$@10"]}}],[["$","script","script-0",{"src":"/nornlore/_next/static/chunks/366kmelcr_snh.js","async":true}],["$","script","script-1",{"src":"/nornlore/_next/static/chunks/23lm09urulc18.js","async":true}],["$","script","script-2",{"src":"/nornlore/_next/static/chunks/3pebbt9h1_gkg.js","async":true}],["$","script","script-3",{"src":"/nornlore/_next/static/chunks/14848zmo504ns.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$7"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nornlore/_next/static/chunks/0x5dtppnf6282.css","precedence":"next"}],["$","script","script-0",{"src":"/nornlore/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English:ital@0;1&family=IM+Fell+DW+Pica:ital@0;1&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cinzel+Decorative:wght@400;700;900&display=swap","rel":"stylesheet"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nornlore — What History Shares Your Birthday? | Born On This Day"}],["$","meta","1",{"name":"description","content":"Discover famous events, people, music, and movies that share your birthday. Daily Prophet style magical newspaper with 366 dates and 2,594 tales."}],["$","link","2",{"rel":"author","href":"https://apoorvdarshan.com"}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$7"}},"u":"$@34","b":"ihluX5oOxI9JjfRogyB0Z"}
-35:I[27201,["$3"],"IconMark"]
+2:T494,{"@context":"https://schema.org","@type":"WebApplication","name":"Nornlore","alternateName":"Nornlore Birthday History","url":"https://nornlore.apoorvdarshan.com/","description":"Enter your birthday and discover the famous events, legendary people, music releases, and movies that share your exact date in history. Styled like the Daily Prophet magical newspaper with moving photographs and enchanted chronicles.","applicationCategory":"Entertainment","operatingSystem":"Any","browserRequirements":"Requires JavaScript","keywords":"birthday history, this day in history, famous birthdays, daily prophet, wizarding newspaper, what happened on my birthday, born on this day, celebrity birthdays, birthday newspaper, moving photographs, enchanted chronicles, harry potter newspaper, birthday facts, songs released on my birthday, movies released on my birthday","inLanguage":"en","isAccessibleForFree":true,"author":{"@type":"Person","name":"Apoorv Darshan","url":"https://apoorvdarshan.com","sameAs":["https://github.com/apoorvdarshan","https://www.linkedin.com/in/apoorvdarshan/","https://x.com/apoorvdarshan"]},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L9",null,{"Component":"$e","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@f","$@10"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/366kmelcr_snh.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0fhqrfc6l6m2_.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3pebbt9h1_gkg.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/14848zmo504ns.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$7"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0x5dtppnf6282.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English:ital@0;1&family=IM+Fell+DW+Pica:ital@0;1&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cinzel+Decorative:wght@400;700;900&display=swap","rel":"stylesheet"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nornlore — What History Shares Your Birthday? | Born On This Day"}],["$","meta","1",{"name":"description","content":"Discover famous events, people, music, and movies that share your birthday. Daily Prophet style magical newspaper with 366 dates and 2,594 tales."}],["$","link","2",{"rel":"author","href":"https://apoorvdarshan.com"}],["$","meta","3",{"name":"author","content":"Apoorv Darshan"}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$7"}},"u":"$@33","b":"gH7s0Ap2aEIIFsqijapyJ"}
+34:I[27201,["$3"],"IconMark"]
 f:{}
 10:"$8:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 13:null
-19:["$","meta","3",{"name":"author","content":"Apoorv Darshan"}]
-1a:["$","meta","4",{"name":"keywords","content":"what happened on my birthday,this day in history,today in history,born on this day,famous birthdays,famous birthdays today,celebrity birthdays,celebrity birthdays today,who shares my birthday,who was born on my birthday,share your birthday with,birthday history,birthday history lookup,birthday history generator,historical events by date,historical events calendar,birthday facts,cool birthday facts,fun birthday history,what happened today in history,on this day in history,birthday newspaper,songs released on my birthday,movies released on my birthday,number one song on my birthday,what movie came out on my birthday,what song was number one on my birthday,music released on this day,daily prophet,daily prophet newspaper,daily prophet style,daily prophet template,daily prophet generator,wizarding newspaper,magical newspaper,harry potter newspaper,harry potter birthday,hogwarts daily prophet,enchanted newspaper,moving photographs,enchanted chronicles,nornlore"}]
-1b:["$","meta","5",{"name":"creator","content":"Apoorv Darshan"}]
-1c:["$","meta","6",{"name":"publisher","content":"Apoorv Darshan"}]
-1d:["$","meta","7",{"name":"robots","content":"index, follow"}]
-1e:["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
-1f:["$","meta","9",{"name":"category","content":"entertainment"}]
-20:["$","link","10",{"rel":"canonical","href":"https://apoorvdarshan.github.io/nornlore/"}]
-21:["$","meta","11",{"property":"og:title","content":"Nornlore — What History Shares Your Birthday?"}]
-22:["$","meta","12",{"property":"og:description","content":"Enter your birthday and discover famous events, people, music, and movies that share your date. Daily Prophet style newspaper with 2,594 tales."}]
-23:["$","meta","13",{"property":"og:url","content":"https://apoorvdarshan.github.io/nornlore/"}]
-24:["$","meta","14",{"property":"og:site_name","content":"Nornlore"}]
-25:["$","meta","15",{"property":"og:locale","content":"en_US"}]
-26:["$","meta","16",{"property":"og:image","content":"https://apoorvdarshan.github.io/nornlore/og-image.png"}]
-27:["$","meta","17",{"property":"og:image:width","content":"1200"}]
-28:["$","meta","18",{"property":"og:image:height","content":"630"}]
-29:["$","meta","19",{"property":"og:image:alt","content":"Nornlore — What History Shares Your Birthday? Daily Prophet style birthday newspaper"}]
-2a:["$","meta","20",{"property":"og:type","content":"website"}]
-2b:["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}]
-2c:["$","meta","22",{"name":"twitter:creator","content":"@apoorvdarshan"}]
-2d:["$","meta","23",{"name":"twitter:title","content":"Nornlore — What History Shares Your Birthday?"}]
-2e:["$","meta","24",{"name":"twitter:description","content":"Discover famous events, people, music, and movies that share your birthday. Daily Prophet style newspaper. 366 dates, 2,594 tales."}]
-2f:["$","meta","25",{"name":"twitter:image","content":"https://apoorvdarshan.github.io/nornlore/og-image.png"}]
-30:["$","link","26",{"rel":"icon","href":"https://apoorvdarshan.github.io/nornlore/favicon.ico"}]
-31:["$","link","27",{"rel":"apple-touch-icon","href":"https://apoorvdarshan.github.io/nornlore/apple-touch-icon.png"}]
-32:["$","$L35","28",{}]
+19:["$","meta","4",{"name":"keywords","content":"what happened on my birthday,this day in history,today in history,born on this day,famous birthdays,famous birthdays today,celebrity birthdays,celebrity birthdays today,who shares my birthday,who was born on my birthday,share your birthday with,birthday history,birthday history lookup,birthday history generator,historical events by date,historical events calendar,birthday facts,cool birthday facts,fun birthday history,what happened today in history,on this day in history,birthday newspaper,songs released on my birthday,movies released on my birthday,number one song on my birthday,what movie came out on my birthday,what song was number one on my birthday,music released on this day,daily prophet,daily prophet newspaper,daily prophet style,daily prophet template,daily prophet generator,wizarding newspaper,magical newspaper,harry potter newspaper,harry potter birthday,hogwarts daily prophet,enchanted newspaper,moving photographs,enchanted chronicles,nornlore"}]
+1a:["$","meta","5",{"name":"creator","content":"Apoorv Darshan"}]
+1b:["$","meta","6",{"name":"publisher","content":"Apoorv Darshan"}]
+1c:["$","meta","7",{"name":"robots","content":"index, follow"}]
+1d:["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+1e:["$","meta","9",{"name":"category","content":"entertainment"}]
+1f:["$","link","10",{"rel":"canonical","href":"https://nornlore.apoorvdarshan.com/"}]
+20:["$","meta","11",{"property":"og:title","content":"Nornlore — What History Shares Your Birthday?"}]
+21:["$","meta","12",{"property":"og:description","content":"Enter your birthday and discover famous events, people, music, and movies that share your date. Daily Prophet style newspaper with 2,594 tales."}]
+22:["$","meta","13",{"property":"og:url","content":"https://nornlore.apoorvdarshan.com/"}]
+23:["$","meta","14",{"property":"og:site_name","content":"Nornlore"}]
+24:["$","meta","15",{"property":"og:locale","content":"en_US"}]
+25:["$","meta","16",{"property":"og:image","content":"https://nornlore.apoorvdarshan.com/og-image.png"}]
+26:["$","meta","17",{"property":"og:image:width","content":"1200"}]
+27:["$","meta","18",{"property":"og:image:height","content":"630"}]
+28:["$","meta","19",{"property":"og:image:alt","content":"Nornlore — What History Shares Your Birthday? Daily Prophet style birthday newspaper"}]
+29:["$","meta","20",{"property":"og:type","content":"website"}]
+2a:["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}]
+2b:["$","meta","22",{"name":"twitter:creator","content":"@apoorvdarshan"}]
+2c:["$","meta","23",{"name":"twitter:title","content":"Nornlore — What History Shares Your Birthday?"}]
+2d:["$","meta","24",{"name":"twitter:description","content":"Discover famous events, people, music, and movies that share your birthday. Daily Prophet style newspaper. 366 dates, 2,594 tales."}]
+2e:["$","meta","25",{"name":"twitter:image","content":"https://nornlore.apoorvdarshan.com/og-image.png"}]
+2f:["$","link","26",{"rel":"icon","href":"https://nornlore.apoorvdarshan.com/favicon.ico"}]
+30:["$","link","27",{"rel":"apple-touch-icon","href":"https://nornlore.apoorvdarshan.com/apple-touch-icon.png"}]
+31:["$","$L34","28",{}]
 7:300
-34:true
+33:true
 7:C
 6:"$undefined"
 14:"$undefined"
-33:"$undefined"
+32:"$undefined"

@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://apoorvdarshan.github.io/nornlore/sitemap.xml
+Sitemap: https://nornlore.apoorvdarshan.com/sitemap.xml
