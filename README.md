@@ -6,7 +6,7 @@
 
 **What history shares your birthday?** Enter your birth date and discover the famous people, world events, music releases, and movies tied to your exact day in history — presented as a magical Daily Prophet-style newspaper.
 
-**Live:** [apoorvdarshan.github.io/nornlore/](https://apoorvdarshan.github.io/nornlore/)
+**Live:** [nornlore.apoorvdarshan.com](https://nornlore.apoorvdarshan.com/)
 
 ## Features
 
@@ -19,7 +19,7 @@
 - Mobile responsive with horizontal-scroll photo strips
 - Shareable date links (`?date=MM-DD`)
 - SEO optimized with Open Graph, Twitter Cards, JSON-LD structured data, sitemap
-- Static export hosted on GitHub Pages
+- Static export hosted on GitHub Pages (custom domain set by `public/CNAME`)
 - Terms of Use and Privacy Policy pages
 - Public visitor count in the footer (anonymous, no cookies)
 
