@@ -5,7 +5,8 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://nornlore.apoorvdarshan.com/";
 
-  const entries: MetadataRoute.Sitemap = [
+  // The ?date= links open the home page on that day and share its canonical, so they don't belong here.
+  return [
     {
       url: base,
       lastModified: new Date(),
@@ -25,21 +26,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
   ];
-
-  // Add all 366 date pages so Google indexes every birthday
-  const daysInMonth = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
-  for (let m = 1; m <= 12; m++) {
-    for (let d = 1; d <= daysInMonth[m - 1]; d++) {
-      const mm = String(m).padStart(2, "0");
-      const dd = String(d).padStart(2, "0");
-      entries.push({
-        url: `${base}?date=${mm}-${dd}`,
-        lastModified: new Date(),
-        changeFrequency: "monthly",
-        priority: 0.7,
-      });
-    }
-  }
-
-  return entries;
 }
